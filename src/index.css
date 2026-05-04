@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;600;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-base-dark: #0A0A1A;
+  --color-base-black: #000000;
+  --color-gold: #2563eb;
+  --color-blue-1: #1565C0;
+  --color-blue-2: #42A5F5;
+  --color-green-1: #2ECC71;
+  --color-green-2: #0D3D1F;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--color-base-dark);
+  color: white;
+  overflow: hidden; /* Prevent scrolling in presentation mode */
+  margin: 0;
+  padding: 0;
+  user-select: none; /* Prevent text selection during rapid clicking */
+}
+
+@keyframes shimmer {
+  0% { background-position: 0% center; }
+  100% { background-position: -200% center; }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Princicpios eticos",
+  "description": "",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
