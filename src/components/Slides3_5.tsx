@@ -218,7 +218,7 @@ export function Slide5({ onNext, onPrev }: SlideProps) {
     <SlideContainer>
       <div className="absolute top-12 left-0 right-0 flex justify-center z-50 pointer-events-none">
         <div className="bg-white/80 backdrop-blur-sm border border-gray-200 text-blue-600 px-6 py-2 rounded-full text-sm font-black tracking-widest uppercase shadow-sm">
-          PRINCIPIO DE BENEFICENCIA Y MALEFICENCIA
+          PRINCIPIO DE BENEFICENCIA Y NO MALEFICENCIA
         </div>
       </div>
       <div className="flex w-full h-full relative p-12">
